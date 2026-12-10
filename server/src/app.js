@@ -10,6 +10,8 @@ app.get('/api/health', (req, res) => res.json({ ok: true }));
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/users', require('./routes/userRoutes'));
 app.use('/api/contracts', require('./routes/contractRoutes'));
+app.use('/api/milestones', require('./routes/milestoneRoutes'));
+app.use('/api/wallet', require('./routes/walletRoutes'));
 
 app.use(errorHandler); // must be LAST
 
