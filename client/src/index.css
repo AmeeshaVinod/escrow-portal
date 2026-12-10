@@ -1,0 +1,16 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f5f6f8; color: #222; }
+.nav { display: flex; gap: 16px; align-items: center; padding: 12px 24px; background: #fff; border-bottom: 1px solid #ddd; flex-wrap: wrap; }
+.spacer { flex: 1; }
+.page { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 12px; }
+.row { display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+input, select { padding: 8px; margin: 4px 0 10px; width: 100%; box-sizing: border-box; }
+button { padding: 8px 14px; cursor: pointer; margin-right: 6px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.badge { padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.PENDING { background: #eee; } .FUNDED { background: #dbeafe; } .RELEASED { background: #dcfce7; } .REFUNDED { background: #fee2e2; }
+.error { color: #b91c1c; margin: 8px 0; }
+.preview { background: #fffbeb; border: 1px solid #f59e0b; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #eee; font-size: 14px; }
+.auth { max-width: 360px; margin: 80px auto; }
